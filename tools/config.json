@@ -1,0 +1,33 @@
+{
+ "n": 3903,
+ "name": "Budget Diary",
+ "function": "financial diary of monthly budget with timeline, milestones and monthly retrospective",
+ "palette": "#4ade80",
+ "layout": "orbit",
+ "port": 39030,
+ "defaults": [
+  48.0,
+  3.0,
+  3000.0,
+  2500.0
+ ],
+ "result": [
+  500.0,
+  166.67,
+  16.67,
+  16.0
+ ],
+ "inputs": [
+  "Diary entries",
+  "Months covered",
+  "Total money in",
+  "Total money out"
+ ],
+ "outputs": [
+  "Net over the period",
+  "Average net per month",
+  "Kept share of money in (%)",
+  "Entries per month"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 14 V96 M30 96 H90 M60 26 H26 M60 26 H94\" stroke=\"#4ade80\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M26 26 L12 56 H40Z M94 26 L80 56 H108Z\" fill=\"#4ade80\"/><circle cx=\"60\" cy=\"14\" r=\"7\" fill=\"#4ade80\"/></svg>"
+}
