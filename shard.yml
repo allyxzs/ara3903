@@ -1,0 +1,10 @@
+name: ara3903
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Budget Diary — financial diary of monthly budget with timeline, milestones and monthly retrospective (ARA 3903, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3903:
+    main: src/main.cr
